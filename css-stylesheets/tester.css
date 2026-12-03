@@ -1,0 +1,1117 @@
+/* Coinfident - basic stylesheet (plain CSS, no animation) */
+
+/* ---------- Page ---------- */
+body {
+    background-color: #dcdcba;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0;
+    padding-top: 100px;
+}
+
+body.has-pills {
+    padding-top: 156px;
+}
+
+h1,
+h2,
+h3 {
+    color: #17241f;
+    line-height: 1.25;
+}
+
+a {
+    color: #234c3c;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #8a6d00;
+}
+
+a:focus,
+button:focus,
+input:focus,
+textarea:focus {
+    outline: 3px solid #17241f;
+}
+
+/* ---------- Skip link ---------- */
+.skip-link {
+    position: fixed;
+    left: 8px;
+    top: -64px;
+    z-index: 200;
+    background-color: #17241f;
+    color: #ffffff;
+    padding: 10px 16px;
+    text-decoration: none;
+}
+
+.skip-link:focus {
+    top: 110px;
+}
+
+/* ---------- Fixed header ---------- */
+body > #main-header,
+#sticky-top {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+}
+
+#main-header {
+    background-color: #234c3c;
+    background-image: url("../images/header-bg-green.jpg");
+    background-repeat: no-repeat;
+    background-position: center top;
+    border-bottom: 3px solid #17241f;
+    height: 97px;
+    color: #ffffff;
+}
+
+#main-header .container {
+    width: 85%;
+    margin: 0 auto;
+}
+
+.brand {
+    float: left;
+    line-height: 97px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.brand:hover {
+    color: #e5c138;
+}
+
+.brand-logo {
+    height: 50px;
+    width: auto;
+    vertical-align: middle;
+    margin-right: 15px;
+}
+
+#navbar {
+    float: right;
+    line-height: 97px;
+}
+
+#navbar ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+#navbar li {
+    display: inline;
+    margin-left: 50px;
+}
+
+#navbar a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#navbar a:hover,
+#navbar a.active {
+    color: #e5c138;
+}
+
+#navbar a.active {
+    border-bottom: 3px solid #e5c138;
+    padding-bottom: 4px;
+}
+
+#main-header a:focus {
+    outline: 3px solid #e5c138;
+}
+
+/* ---------- Hero (Home) ---------- */
+#showcase {
+    background-color: #333333;
+    background-image: url("../images/showcase-dark.jpg");
+    background-repeat: no-repeat;
+    background-position: center center;
+    padding: 40px 20px 60px 20px;
+    text-align: center;
+}
+
+#showcase .container {
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+#showcase h1 {
+    color: #ffffff;
+    font-size: 50px;
+    line-height: 1.25;
+    margin: 0;
+    padding-top: 30px;
+}
+
+#showcase p {
+    color: #ffffff;
+    margin: 0;
+    padding-top: 30px;
+}
+
+.button-style {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #17241f;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    padding: 12px 28px;
+    margin-top: 20px;
+}
+
+.button-style:hover {
+    background-color: #e5c138;
+    color: #17241f;
+}
+
+/* ---------- Footer ---------- */
+#main-footer {
+    background-color: #17241f;
+    color: #dadada;
+    text-align: center;
+    padding: 20px;
+}
+
+#main-footer p {
+    margin: 0;
+}
+
+.footer-logo {
+    width: 54px;
+    height: 54px;
+    padding: 11px;
+    background-color: #ffffff;
+    vertical-align: middle;
+    margin-right: 14px;
+}
+
+.footer-text {
+    display: inline-block;
+    vertical-align: middle;
+    text-align: center;
+}
+
+#main-footer .footer-nav {
+    margin: 8px 0 6px 0;
+}
+
+.footer-nav a {
+    color: #dadada;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.footer-nav a:hover,
+.footer-nav a:focus {
+    color: #e5c138;
+    text-decoration: underline;
+}
+
+.footer-nav span {
+    color: #e5c138;
+    font-size: 22px;
+    margin: 0 10px;
+}
+
+#main-footer .footer-brand {
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #e5c138;
+}
+
+/* ---------- Shared sections (Home and Contact) ---------- */
+main {
+    display: block;
+    padding-bottom: 40px;
+}
+
+.page-section {
+    max-width: 928px;
+    margin: 0 auto;
+    padding: 40px 16px 0 16px;
+    overflow: hidden;
+}
+
+.page-section h1 {
+    margin: 0 0 16px 0;
+    font-size: 32px;
+}
+
+.page-section h2 {
+    margin: 0 0 12px 0;
+    font-size: 26px;
+}
+
+.page-section h3 {
+    margin: 0 0 6px 0;
+    font-size: 18px;
+}
+
+.page-section p {
+    max-width: 640px;
+    margin: 0 0 12px 0;
+}
+
+.page-section ul,
+.page-section ol {
+    padding-left: 24px;
+    line-height: 1.8;
+}
+
+.split img {
+    float: left;
+    width: 280px;
+    height: auto;
+}
+
+.split-text {
+    margin-left: 312px;
+}
+
+.feature-grid {
+    list-style: none;
+    margin: 0 -8px;
+    padding: 0;
+    overflow: hidden;
+}
+
+.page-section .feature-grid {
+    padding-left: 0;
+}
+
+.feature {
+    float: left;
+    width: 33.33%;
+}
+
+.feature .card {
+    background-color: #f4f4e2;
+    border: 1px solid #c3c6a3;
+    padding: 18px;
+    margin: 0 8px;
+    line-height: 1.5;
+}
+
+.feature .card p {
+    margin: 0 0 10px 0;
+}
+
+.importance-img {
+    float: left;
+    width: 45%;
+    height: auto;
+}
+
+.importance-text {
+    float: right;
+    width: 51%;
+}
+
+.importance h2 {
+    margin-top: 0;
+}
+
+/* ---------- Contact page ---------- */
+.contact-hero .lead {
+    font-size: 18px;
+    margin: 0 0 18px 0;
+    color: #234c3c;
+}
+
+.banner {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.team-grid {
+    list-style: none;
+    margin: 0 -10px;
+    padding: 0;
+    overflow: hidden;
+}
+
+.page-section .team-grid {
+    padding-left: 0;
+}
+
+.team-card {
+    float: left;
+    width: 50%;
+    margin-bottom: 20px;
+}
+
+.team-card.clear {
+    clear: left;
+}
+
+.team-card .card {
+    background-color: #f4f4e2;
+    border: 1px solid #c3c6a3;
+    padding: 16px;
+    margin: 0 10px;
+    overflow: hidden;
+    line-height: 1.4;
+}
+
+.team-photo {
+    float: left;
+    width: 130px;
+    height: 130px;
+    overflow: hidden;
+    border: 3px solid #e5c138;
+    background-color: #234c3c;
+}
+
+.team-photo img {
+    display: block;
+    width: 130px;
+    height: auto;
+}
+
+.team-photo img.tall {
+    margin-top: -13px;
+}
+
+.team-info {
+    margin-left: 156px;
+}
+
+.page-section .team-info h3 {
+    margin: 0 0 6px 0;
+    font-size: 21px;
+}
+
+.page-section .team-info .team-role {
+    margin: 0 0 6px 0;
+    font-size: 15px;
+    font-weight: bold;
+    color: #234c3c;
+}
+
+.team-mail {
+    font-size: 14px;
+    word-wrap: break-word;
+}
+
+.contact-grid {
+    margin: 0 -10px;
+    overflow: hidden;
+}
+
+.contact-col {
+    float: left;
+    width: 50%;
+}
+
+.contact-card,
+.contact-form {
+    background-color: #f4f4e2;
+    border: 1px solid #c3c6a3;
+    border-top: 5px solid #e5c138;
+    padding: 20px;
+    margin: 0 10px;
+}
+
+.page-section ul.plain {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+}
+
+.page-section ul.plain li {
+    margin: 0 0 10px 0;
+    line-height: 1.5;
+}
+
+.form-field {
+    margin: 0 0 14px 0;
+}
+
+.page-section .form-field .form-label {
+    font-size: 14px;
+    font-weight: bold;
+    margin: 0 0 4px 0;
+}
+
+.form-field input,
+.form-field textarea {
+    width: 90%;
+    padding: 9px 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    border: 1px solid #b8bec8;
+    background-color: #ffffff;
+}
+
+button.form-button {
+    border: 0;
+    cursor: pointer;
+    background-color: #234c3c;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 0;
+}
+
+button.form-button:hover {
+    background-color: #e5c138;
+    color: #17241f;
+}
+
+.page-section .form-note {
+    font-size: 14px;
+    color: #4a5348;
+    margin: 10px 0 0 0;
+}
+
+.ack-list li {
+    margin-bottom: 8px;
+    word-wrap: break-word;
+}
+
+/* ---------- Main page: pills bar ---------- */
+#sticky-top #main-header {
+    position: static;
+}
+
+.page-jump {
+    background-color: #17241f;
+    border-bottom: 3px solid #e5c138;
+    height: 44px;
+    padding-top: 9px;
+    text-align: center;
+}
+
+.page-jump a {
+    display: inline-block;
+    margin: 0 4px;
+    padding: 6px 14px;
+    border: 1px solid #8a6d00;
+    background-color: #e5c138;
+    color: #17241f;
+    font-size: 15px;
+    line-height: 22px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.page-jump a:hover {
+    background-color: #234c3c;
+    border-color: #234c3c;
+    color: #ffffff;
+}
+
+/* Empty link placed above each heading so the fixed bars do not cover it */
+a.anchor {
+    display: block;
+    position: relative;
+    top: -172px;
+    height: 0;
+    visibility: hidden;
+}
+
+/* ---------- Main page: guide and calculator ---------- */
+#calc-main {
+    max-width: 928px;
+    margin: 0 auto;
+    padding: 32px 16px 48px 16px;
+}
+
+#calc-main h1 {
+    margin: 0 0 8px 0;
+    font-size: 32px;
+}
+
+#calc-main p {
+    margin: 0 0 12px 0;
+}
+
+#calc-main .calc-intro {
+    max-width: 640px;
+    margin: 0 0 24px 0;
+    color: #4a5348;
+}
+
+.calc-section {
+    margin: 0 0 36px 0;
+    overflow: hidden;
+}
+
+.calc-section.split {
+    margin-bottom: 40px;
+}
+
+.calc-section h2,
+.calc-title {
+    margin: 0 0 10px 0;
+    font-size: 24px;
+}
+
+.calc-section h3 {
+    margin: 22px 0 4px 0;
+    font-size: 17px;
+}
+
+.calc-section ul,
+.calc-section ol {
+    margin: 0 0 8px 0;
+    padding-left: 24px;
+    line-height: 1.8;
+}
+
+#calc-main .calc-section p {
+    max-width: 640px;
+}
+
+#calc-form {
+    margin-bottom: 36px;
+    overflow: hidden;
+}
+
+.calc-card {
+    background-color: #ffffff;
+    border: 1px solid #c3c6a3;
+    border-top: 5px solid #234c3c;
+    padding: 18px;
+}
+
+.calc-card.allowance {
+    background-color: #f4f4e2;
+    border-top-color: #e5c138;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+.calc-card.wants {
+    border-top-color: #e5c138;
+}
+
+.calc-card.savings {
+    border-top-color: #7a4f2a;
+}
+
+.calc-cols {
+    margin: 0 -8px;
+    overflow: hidden;
+}
+
+.calc-col {
+    float: left;
+    width: 33.33%;
+}
+
+.calc-col .calc-card {
+    margin: 0 8px;
+}
+
+.calc-head {
+    overflow: hidden;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.calc-head h3 {
+    float: left;
+    margin: 0;
+    font-size: 18px;
+}
+
+#calc-main .calc-head .calc-sub {
+    float: right;
+    margin: 0;
+    font-size: 15px;
+    color: #234c3c;
+}
+
+.calc-card.wants .calc-sub {
+    color: #7a5f00;
+}
+
+.calc-card.savings .calc-sub {
+    color: #7a4f2a;
+}
+
+#calc-main .hint {
+    margin: 6px 0 16px 0;
+    font-size: 14px;
+    line-height: 1.4;
+    color: #4a5348;
+}
+
+.calc-field {
+    margin: 0 0 12px 0;
+}
+
+#calc-main .calc-label {
+    font-size: 14px;
+    font-weight: bold;
+    margin: 0 0 4px 0;
+}
+
+.calc-money .peso {
+    display: inline-block;
+    width: 10%;
+    color: #4a5348;
+}
+
+.calc-money input {
+    width: 76%;
+    padding: 9px 8px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    border: 1px solid #b8bec8;
+    background-color: #ffffff;
+}
+
+.calc-card.allowance .calc-field {
+    max-width: 320px;
+    margin: 0;
+}
+
+.calc-allow-input {
+    float: left;
+    width: 55%;
+}
+
+.calc-side {
+    float: right;
+    width: 40%;
+}
+
+.calc-period {
+    display: inline-block;
+    margin: 0 0 14px 0;
+    border: 1px solid #234c3c;
+}
+
+.calc-period div {
+    display: inline-block;
+    padding: 7px 18px;
+    background-color: #ffffff;
+    color: #234c3c;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.calc-period div.selected {
+    background-color: #234c3c;
+    color: #ffffff;
+}
+
+.calc-actions button {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    padding: 11px 20px;
+    margin: 0 8px 12px 0;
+    border: 1px solid #17241f;
+    background-color: #ffffff;
+    color: #17241f;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.calc-actions .primary {
+    background-color: #234c3c;
+    border-color: #234c3c;
+    color: #ffffff;
+}
+
+.calc-actions .primary:hover {
+    background-color: #e5c138;
+    border-color: #e5c138;
+    color: #17241f;
+}
+
+.calc-balance {
+    padding: 10px 16px;
+    background-color: #ffffff;
+    border: 1px solid #c3c6a3;
+}
+
+#calc-main .calc-balance p {
+    margin: 4px 0;
+    font-size: 15px;
+}
+
+/* ---------- Main page: sample result ---------- */
+#calc-main h3.sample-label {
+    margin: 0 0 12px 0;
+    font-size: 18px;
+    color: #234c3c;
+}
+
+.calc-verdict {
+    background-color: #ffffff;
+    border: 1px solid #2e7d4f;
+    padding: 18px 20px;
+    margin: 0 0 24px 0;
+    overflow: hidden;
+}
+
+.calc-badge {
+    float: left;
+    width: 92px;
+    padding: 10px 0;
+    background-color: #2e7d4f;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 18px;
+    text-align: center;
+}
+
+.verdict-text {
+    margin-left: 120px;
+}
+
+.calc-verdict h2 {
+    margin: 0 0 4px 0;
+    font-size: 18px;
+}
+
+#calc-main .calc-verdict p {
+    margin: 0;
+    line-height: 1.5;
+}
+
+.calc-bars {
+    margin: 0 0 24px 0;
+}
+
+.calc-bars h3 {
+    margin: 0 0 12px 0;
+    font-size: 17px;
+}
+
+#calc-main .calc-bar-label {
+    font-size: 14px;
+    color: #4a5348;
+    margin: 10px 0 4px 0;
+}
+
+.calc-bar {
+    height: 34px;
+    background-color: #cfd1b0;
+    overflow: hidden;
+}
+
+.calc-bar span {
+    float: left;
+    height: 34px;
+    line-height: 34px;
+    text-align: center;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: bold;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.b-needs {
+    background-color: #234c3c;
+}
+
+.b-wants {
+    background-color: #e5c138;
+    color: #17241f;
+}
+
+.calc-bar .b-wants {
+    color: #17241f;
+}
+
+.b-save {
+    background-color: #7a4f2a;
+}
+
+.w50 {
+    width: 50%;
+}
+
+.w30 {
+    width: 30%;
+}
+
+.w20 {
+    width: 20%;
+}
+
+.calc-advice {
+    padding: 16px 20px;
+    background-color: #f4f4e2;
+    border: 1px solid #c3c6a3;
+}
+
+.calc-advice h3 {
+    margin: 0 0 8px 0;
+    font-size: 17px;
+}
+
+.calc-advice ul {
+    margin: 0;
+    padding-left: 22px;
+    line-height: 1.7;
+}
+
+.calc-resources {
+    margin-top: 16px;
+    padding: 18px 20px;
+    background-color: #f4f4e2;
+    border: 1px solid #c3c6a3;
+}
+
+.calc-resources h2 {
+    margin: 0 0 10px 0;
+    font-size: 18px;
+}
+
+.calc-resources ul {
+    margin: 0;
+    padding-left: 20px;
+    line-height: 1.8;
+}
+
+.calc-results {
+    margin-top: 24px;
+}
+
+.calc-table-wrap {
+    overflow: auto;
+    margin: 0 0 28px 0;
+}
+
+.calc-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.calc-table th {
+    text-align: right;
+    font-size: 14px;
+    color: #4a5348;
+    padding: 8px 10px;
+    border-bottom: 2px solid #c3c6a3;
+}
+
+.calc-table td {
+    text-align: right;
+    padding: 12px 10px;
+    border-bottom: 1px solid #c3c6a3;
+}
+
+.calc-table th:first-child,
+.calc-table td:first-child {
+    text-align: left;
+    font-weight: bold;
+}
+
+.calc-tag {
+    display: inline-block;
+    padding: 3px 12px;
+    background-color: #2e7d4f;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* ---------- Phone (the only media query) ---------- */
+@media (max-width: 720px) {
+    body {
+        padding-top: 112px;
+    }
+
+    body.has-pills {
+        padding-top: 168px;
+    }
+
+    #main-header {
+        height: 109px;
+    }
+
+    #main-header .container {
+        width: 94%;
+    }
+
+    .brand {
+        float: none;
+        display: block;
+        text-align: center;
+        line-height: 66px;
+        font-size: 24px;
+    }
+
+    .brand-logo {
+        height: 40px;
+        margin-right: 10px;
+    }
+
+    #navbar {
+        float: none;
+        text-align: center;
+        line-height: 34px;
+    }
+
+    #navbar li {
+        margin: 0 10px;
+    }
+
+    #navbar a {
+        font-size: 15px;
+    }
+
+    .page-jump a {
+        margin: 0 2px;
+        padding: 6px 7px;
+        font-size: 13px;
+    }
+
+    a.anchor {
+        top: -184px;
+    }
+
+    #showcase {
+        padding: 20px 16px 40px 16px;
+    }
+
+    #showcase h1 {
+        font-size: 30px;
+        padding-top: 20px;
+    }
+
+    #showcase p {
+        padding-top: 16px;
+    }
+
+    .split img {
+        float: none;
+        display: block;
+        width: 240px;
+        margin: 0 auto 16px auto;
+    }
+
+    .split-text {
+        margin-left: 0;
+    }
+
+    .feature,
+    .team-card,
+    .contact-col,
+    .calc-col {
+        float: none;
+        width: auto;
+    }
+
+    .calc-col {
+        margin-bottom: 16px;
+    }
+
+    .importance-img,
+    .importance-text {
+        float: none;
+        width: 100%;
+    }
+
+    .importance-img {
+        margin-bottom: 16px;
+    }
+
+    .feature .card {
+        margin-bottom: 12px;
+    }
+
+    .contact-col {
+        margin-bottom: 20px;
+    }
+
+    .team-card.clear {
+        clear: none;
+    }
+
+    .team-card .card {
+        padding: 12px;
+    }
+
+    .team-photo {
+        width: 76px;
+        height: 76px;
+        border-width: 2px;
+    }
+
+    .team-photo img {
+        width: 76px;
+    }
+
+    .team-photo img.tall {
+        margin-top: -8px;
+    }
+
+    .team-info {
+        margin-left: 96px;
+    }
+
+    .page-section .team-info h3 {
+        font-size: 18px;
+    }
+
+    .page-section .team-info .team-role {
+        font-size: 13px;
+    }
+
+    .team-mail {
+        font-size: 12px;
+    }
+
+    .calc-allow-input,
+    .calc-side {
+        float: none;
+        width: auto;
+    }
+
+    .calc-side {
+        margin-top: 16px;
+    }
+
+    .calc-badge {
+        float: none;
+        display: inline-block;
+        margin-bottom: 10px;
+        padding: 10px 24px;
+        width: auto;
+    }
+
+    .verdict-text {
+        margin-left: 0;
+    }
+
+    .calc-bar span {
+        font-size: 11px;
+        line-height: 17px;
+        white-space: normal;
+    }
+
+    .calc-table th,
+    .calc-table td {
+        padding: 8px 4px;
+        font-size: 13px;
+    }
+
+    #main-footer {
+        padding: 16px;
+    }
+}
